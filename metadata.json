@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sweet Souls Matrimony",
+  "description": "Premium matrimony application designed to connect sweet souls. Discover certified profiles, chat with matches, upgrade to premium features, and find your perfect life partner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
